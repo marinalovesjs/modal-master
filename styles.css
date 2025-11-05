@@ -1,0 +1,51 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  text-align: center;
+  margin-top: 50px;
+}
+
+button {
+  cursor: pointer;
+  padding: 10px 20px;
+  font-size: 18px;
+}
+
+.modal {
+  position: fixed;
+  inset: 0;
+  display: none;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal.active {
+  display: flex;
+}
+
+.modal__overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.modal__window {
+  position: relative;
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  z-index: 10;
+}
+
+.modal__close {
+  position: absolute;
+  right: 10px;
+  top: 5px;
+  border: none;
+  background: none;
+  font-size: 22px;
+  cursor: pointer;
+}

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Modal Master</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Modal Master</h1>
+    <button class="open-modal">Открыть модал</button>
+  </main>
+
+  <div class="modal" aria-hidden="true">
+    <div class="modal__overlay"></div>
+    <div class="modal__window">
+      <button class="modal__close">&times;</button>
+      <h2>Привет, Марина!</h2>
+      <p>Это модальное окно 💫</p>
+      <button class="cta">Ок!</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
